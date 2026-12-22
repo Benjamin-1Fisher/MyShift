@@ -1,10 +1,40 @@
 # MyShift
 
+**Weekly shift planning for Hebrew-speaking teams**  
+Next.js · TypeScript · Supabase · PostgreSQL · Playwright
+
+[Open the demo](https://my-shift-zeta.vercel.app/demo) · [Planner](src/lib/planner.ts) · [Database migrations](supabase/migrations) · [Tests](tests) · [מדריך בעברית](#hebrew)
+
+A manager can adjust next week's roster without changing what employees see. MyShift checks each assignment against availability, qualifications, overlapping shifts and rest periods. Employees see the changes when the manager publishes the draft.
+
+![Weekly roster with departments and shifts by day](docs/screenshots/roster.png)
+
+### Try the workflow
+
+1. Open the Hebrew demo with sample staff. No account is required.
+2. Generate a weekly plan and inspect a gap in coverage. Try assigning someone outside their availability.
+3. Review the changes, publish the roster and switch to the employee view.
+
+The demo stores changes in the browser. The organization workspace uses Supabase Auth and PostgreSQL. See the [planner tests](tests/planner.test.ts) and the [browser flows](e2e/flows.spec.ts) for examples.
+
+<details>
+<summary>Mobile screenshots · Availability, shift editing and employee schedule</summary>
+
+<p>
+  <img src="docs/screenshots/availability-mobile.png" width="29%" alt="Employee availability">
+  <img src="docs/screenshots/shift-editor-mobile.png" width="29%" alt="Shift editor">
+  <img src="docs/screenshots/employee-mobile.png" width="29%" alt="Published personal schedule">
+</p>
+
+</details>
+
+<a id="hebrew"></a>
+
+## ניהול משמרות בעברית
+
 מערכת ניהול משמרות בעברית ובכיוון RTL. מנהלים בונים סידור מחלקתי, בודקים שיבוצים ומפרסמים אותם. עובדים רואים את המשמרות האישיות שפורסמו ומדווחים על זמינות והיעדרויות.
 
 [הרצה מקומית](#quick-start) · [תרגול בדמו](#demo) · [סידור עבודה](#scheduling) · [צוות ועובדים](#team) · [הגדרות](#settings) · [חיבור ארגון](#organization) · [בדיקות וקוד](#checks)
-
-![הלוח השבועי במחשב עם מחלקות, מסננים ושיבוצים לפי יום](docs/screenshots/roster.png)
 
 ## מה נחסך בעבודה היומיומית
 
